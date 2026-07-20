@@ -1,0 +1,14 @@
+{
+  "name": "payos-backend-knj",
+  "version": "1.0.0",
+  "description": "Backend nhận thanh toán payOS cho Tiệm Vàng KNJ",
+  "main": "server-payos-example.js",
+  "scripts": {
+    "start": "node server-payos-example.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
